@@ -1,5 +1,5 @@
-name: Release APK
 # Push a tag like v1.0 to build a signed APK and publish it on the Releases page.
+name: Release APK
 on:
   push:
     tags: ['v*']
