@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="voice"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_voice">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.allonapp.planner"
+            android:targetClass="com.allonapp.planner.MainActivity">
+            <extra android:name="route" android:value="voice" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="session"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_workout">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.allonapp.planner"
+            android:targetClass="com.allonapp.planner.MainActivity">
+            <extra android:name="route" android:value="session" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="jarvis"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_jarvis">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.allonapp.planner"
+            android:targetClass="com.allonapp.planner.MainActivity">
+            <extra android:name="route" android:value="jarvis" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="add_task"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_add_task">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.allonapp.planner"
+            android:targetClass="com.allonapp.planner.MainActivity">
+            <extra android:name="quick_add" android:value="true" />
+        </intent>
+    </shortcut>
+</shortcuts>

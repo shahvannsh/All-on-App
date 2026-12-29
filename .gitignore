@@ -1,0 +1,15 @@
+# secrets and local config - never commit these
+local.properties
+keystore.properties
+*.jks
+*.keystore
+# build output
+build/
+.gradle/
+.idea/
+*.apk
+*.aab
+
+# build helper output
+build_log.txt
+build_errors.txt

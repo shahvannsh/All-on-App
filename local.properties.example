@@ -1,0 +1,6 @@
+# Copy to local.properties (it is git-ignored). Never commit real keys.
+# OpenWeather free key: https://home.openweathermap.org/api_keys (takes up to 2 hours to activate)
+OPENWEATHER_API_KEY=
+# AdMob ids from https://admob.google.com (leave empty to use Google's TEST ads while developing)
+ADMOB_APP_ID=
+ADMOB_BANNER_ID=

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All on App - Privacy Policy</title>
+<style>
+:root{color-scheme:light dark;--bg:#fbfaff;--fg:#14122c;--mut:#5b5880;--acc:#4a3ad2}
+@media (prefers-color-scheme:dark){:root{--bg:#10102a;--fg:#ececff;--mut:#b8b6d8;--acc:#9a8dff}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:2rem;margin:0 0 4px} h2{margin-top:2rem;color:var(--acc)} em{color:var(--mut)} a{color:var(--acc)}
+</style></head><body><main>
+<h1>Privacy Policy for All on App</h1>
+<p><em>Last updated: 16 October 2026</em></p>
+<p>All on App ("the app") is developed by Vannsh Shah. This policy explains what data the app accesses and what happens to it.</p>
+<h2>Summary</h2>
+<p>All on App keeps your data on your device. It has no account system and no backend server of its own, and the developer does not collect, sell, or share your personal data. The app is free and shows ads through Google AdMob on two screens, so Google's advertising SDK handles some device data as described under "Ads" below. Your tasks, habits, workouts, health data and anything you type are never given to advertisers.</p>
+<h2>Data stored on your device</h2>
+<p>Stored locally in the app's private storage and never sent to the developer:
+- Tasks, reminder times, priorities and repeat settings
+- Habits, schedules, daily check-ins, progress and streaks
+- Workout entries, your workout plan and custom routines
+- Your answers to the plan questionnaire (name, age, sex, height, weight, goal, experience, equipment, limitations, schedule and preferred times) and your body-weight log
+- Daily water and protein totals
+- Fact Checker conversation history
+- Alarm settings and settings such as theme, privacy options and spoken-reply preference</p>
+<p>Uninstalling the app deletes this data, unless you made a backup (see below).</p>
+<h2>Backups you control</h2>
+<ul>
+<li><strong>Manual backup:</strong> you can export a backup file and restore it later. The file is saved where you choose.</li>
+<li><strong>Automatic backup:</strong> if you turn it on, the app saves a backup file once a day into a folder you pick (for example a folder in your Google Drive). The files are not encrypted. They are stored with the storage provider you chose, under that provider's policies, not ours. You can turn this off at any time.</li>
+<li>Backup files never contain your Fact Checker API key.</li>
+<li>Android's own cloud backup may also back up the app's data to your Google account, under Google's policies. Your API key is excluded from that.</li>
+</ul>
+<h2>Health Connect (optional)</h2>
+<p>If you choose "Connect health app" in Settings, the app asks Android's Health Connect for permission to <strong>read</strong> your steps, active calories burned, sleep and body weight. Health Connect is where apps such as Samsung Health, Google Fit, Fitbit and Garmin share your tracked data. The app reads it on your device to show today's totals, to fill in a step habit and to add your weight to your progress chart. This data is never uploaded, shared, sold, or used for advertising or ad targeting, and the app never writes to Health Connect. You can allow each type separately and revoke any of them at any time in Health Connect.</p>
+<h2>Sharing your progress (optional)</h2>
+<p>"Share my week" creates a picture of your weekly totals (workout days, habit rate, study hours, best streak, level) on your device and hands it to the app you choose in Android's share sheet. Nothing is sent unless you pick an app and send it, and the picture is stored only in the app's temporary cache.</p>
+<h2>Saathi (optional voice assistant)</h2>
+<p>Saathi mode lets you talk to the app. Speech recognition and speech output use Android's built-in services. By default Saathi runs on a built-in brain on your device and sends nothing anywhere (except a Wikipedia lookup if you ask a general question). If you add your own AI key in Settings (Anthropic, or the NVIDIA key used by Fact Checker), then each time you talk to Saathi, what you said and a short summary of your day (names of your open tasks and habits, whether they are done, today's workout name, water and protein totals) are sent over HTTPS to that provider to produce a reply, under their privacy policy. Health Connect data (steps, calories, sleep, weight) and any location information are never included. Your key is stored encrypted on your device and you can remove it at any time in Settings. Saathi can add or complete tasks and habits and log workouts, water, protein and weight on your device when you ask.</p>
+<h2>Ads</h2>
+<p>All on App is free and shows ads (Google AdMob) on the Today and Progress screens, never during workouts, sessions or alarms. To show ads, Google's advertising SDK may collect and use your device's advertising ID, IP address (approximate location), device and app information and ad interaction data, under Google's privacy policy. Where required by law (for example in the European Economic Area and the UK) the app first shows a consent form, and you can change your choice later in Settings &gt; Ads &gt; Ad privacy choices. On Android you can also reset or delete your advertising ID in the system privacy settings. Health, sleep, weight and activity data from Health Connect, and anything you type into the app, are never given to the ad SDK or used to choose ads.</p>
+<h2>Features that contact an outside service</h2>
+<p><strong>Fact Checker (Wikipedia mode, default):</strong> your question is sent to Wikipedia's public API to look up an article summary. No account, device ID, or personal identifier is attached.</p>
+<p><strong>Fact Checker (NVIDIA AI mode, optional):</strong> if you enter your own NVIDIA API key, your question and recent conversation history are sent to NVIDIA's API using your key, under NVIDIA's own privacy policy. Your key is stored encrypted on your device (Android Keystore) and is only sent to NVIDIA's API.</p>
+<p><strong>Smart alarm (weather):</strong> when you set a city for the smart alarm, your phone's built-in location lookup turns the city name into coordinates (this may contact Google's location service), and the app sends those coordinates, not your name or other details, to the Google Weather API to get the forecast. If you add your own OpenWeather key in Settings, or in development builds without a Google key, the OpenWeather or Open-Meteo services are used instead. Weather data is shown with its provider's credit. We do not store your weather requests.</p>
+<p><strong>Voice commands and spoken replies:</strong> when you tap the microphone, your phone's built-in speech recognition (controlled by your device maker or Google, not by this app) transcribes what you say. If you enable spoken replies, your phone's text-to-speech engine reads confirmations aloud. Voice commands are interpreted on your device.</p>
+<p><strong>YouTube links:</strong> the "Watch form" and "YouTube" buttons open a YouTube search in your browser or the YouTube app. That is then governed by YouTube's policies.</p>
+<h2>Security</h2>
+<ul>
+<li>Optional app lock uses your phone's fingerprint, face or screen lock. When on, the app hides its screen in recent apps and blocks screenshots.</li>
+<li>Optional lock-screen privacy hides task and habit names in notifications on the lock screen.</li>
+<li>Data in transit uses HTTPS only.</li>
+</ul>
+<h2>Google sign-in and Drive backup (optional)</h2>
+<p>If you choose "Sign in with Google" in Settings, the app uses Google sign-in to learn the email address and name of your Google account. They are shown in Settings and kept on your device. The app also asks for permission to use a hidden app-data folder in your own Google Drive (the Google Drive "app data" permission). Your backup file (tasks, habits, workouts and settings; encrypted if you set a backup passphrase) is uploaded to that folder in your Google account. We run no servers, we never receive your backup, and the app cannot see your other Drive files. The newest five backups are kept. You can sign out at any time in Settings. Backups stay in your Drive until you delete them (Google Drive settings, Manage apps, delete hidden app data).</p>
+<h2>Android backup</h2>
+<p>If Android's own backup is turned on in your phone settings, Android may store this app's data (tasks, habits, workouts and settings) in your own Google account backup. We do not receive it. API keys, Google account details, the backup passphrase and the background picture are excluded from that backup.</p>
+<h2>Calendar (optional)</h2>
+<p>If you tap "Allow" on the Today screen, the app asks Android for permission to <strong>read</strong> the events in the calendars on your device. It shows today's events on the Today screen. The app never writes to or changes your calendar. Calendar events are read on your device and are not uploaded, except in one case: if you have added your own AI key for Saathi (see above), the titles and start times of today's events are included in the short summary sent to that AI provider so Saathi can plan around them. You can deny or revoke calendar access at any time in Android settings.</p>
+<h2>Permissions the app requests, and why</h2>
+<ul>
+<li><strong>Notifications:</strong> task reminders, habit reminders, the daily briefing and alarms.</li>
+<li><strong>Exact alarms and full-screen notifications:</strong> so reminders and alarms fire on time and the alarm screen can appear over the lock screen.</li>
+<li><strong>Microphone:</strong> only when you tap the microphone button for voice commands.</li>
+<li><strong>Internet:</strong> for ads, Fact Checker and the smart alarm's weather check.</li>
+<li><strong>Advertising ID (AD_ID):</strong> used by the ads SDK; you can reset or delete it in Android settings.</li>
+<li><strong>Boot completed:</strong> so alarms and reminders are re-armed after your phone restarts.</li>
+<li><strong>Vibrate:</strong> for alarm and timer vibration.</li>
+<li><strong>Calendar: read events (optional):</strong> to show today's events; described above.</li>
+<li><strong>Health Connect: read steps, active calories, sleep and weight (optional):</strong> described above.</li>
+</ul>
+<p>The app does not request access to contacts, photos, camera, call logs, SMS, or precise location.</p>
+<h2>Children's privacy</h2>
+<p>All on App is not directed at children (it is for ages 18 and over) and does not knowingly collect personal data from anyone.</p>
+<h2>Changes to this policy</h2>
+<p>If the app's data practices change, this policy will be updated and the date above will change.</p>
+<h2>Contact</h2>
+<p>shahvannsh@gmail.com</p>
+</main></body></html>

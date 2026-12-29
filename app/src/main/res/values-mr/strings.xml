@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shortcut_voice">आवाज कमांड</string>
+    <string name="shortcut_workout">व्यायाम सुरू करा</string>
+    <string name="shortcut_jarvis">Saathi शी बोला</string>
+    <string name="shortcut_add_task">कार्य जोडा</string>
+    <string name="app_name">All on App</string>
+</resources>
