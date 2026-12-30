@@ -30,7 +30,7 @@ jobs:
           {
             echo "storeFile=$RUNNER_TEMP/release.jks"
             echo "storePassword=$KEYSTORE_PASSWORD"
-            echo "keyAlias=$KEY_ALIAS"
+            echo "keyAlias=autopilot"
             echo "keyPassword=$KEY_PASSWORD"
           } > keystore.properties
           {
