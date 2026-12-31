@@ -4,6 +4,12 @@ Your whole day in one Android app: tasks, habits, workouts, alarms and study too
 
 **[Download the latest APK](https://github.com/shahvannsh/All-on-App/releases/latest)**
 
+## Watch
+
+- [Launch video](https://shahvannsh.github.io/All-on-App/videos/launch.mp4)
+- [How to install](https://shahvannsh.github.io/All-on-App/videos/install.mp4)
+- [Full feature tour](https://shahvannsh.github.io/All-on-App/videos/full-tour.mp4)
+
 ## Features
 
 - **Today:** dashboard, Plan my day, daily quests, water and protein logging

@@ -65,7 +65,7 @@ object NvidiaClient {
                 .getString("content")
             Result.success(ChatResult(text.ifBlank { "(empty response)" }))
         } catch (e: Exception) {
-            Result.failure(Exception("Could not reach NVIDIA API. (${e.message})"))
+            Result.failure(Exception("Could not reach NVIDIA API. Check your internet connection."))
         }
     }
 }

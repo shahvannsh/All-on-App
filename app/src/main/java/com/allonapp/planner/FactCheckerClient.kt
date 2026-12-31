@@ -49,7 +49,7 @@ object FactCheckerClient {
             val source = if (withSource) "\n\nSource: Wikipedia, CC BY-SA 4.0\nhttps://en.wikipedia.org/wiki/$key" else ""
             Result.success("$title\n\n$extract$source")
         } catch (e: Exception) {
-            Result.failure(Exception("Could not reach Wikipedia. Check your internet connection. (${e.message})"))
+            Result.failure(Exception("Could not reach Wikipedia. Check your internet connection."))
         }
     }
 }

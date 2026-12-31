@@ -31,8 +31,8 @@ android {
         applicationId = "com.allonapp.planner"
         minSdk = 26
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.0.1"
         manifestPlaceholders["admobAppId"] = admobAppId
         buildConfigField("String", "ADMOB_BANNER_ID", "\"$admobBannerId\"")
         buildConfigField("String", "GOOGLE_WEATHER_KEY", "\"${cfg("GOOGLE_WEATHER_KEY", "")}\"")
